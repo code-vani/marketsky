@@ -1,8 +1,9 @@
 """Risk limits, position size and trade log for the rules system (long or cash).
 
-The limits were fixed by reasoning and were NOT tuned. The overall limit never restarts, and positions
-shrink close to it. It replaced a first version (`room_per_trade=None`) that paused and restarted from
-a new peak, so losses could add up beyond the limit. REPORT.md explains the change; both are reported.
+The limit values were set by reasoning, not by trying alternatives. The final form of the overall limit
+(it never restarts, and positions shrink close to it) was chosen after seeing results, including the test
+years. It replaced a first version (`room_per_trade=None`) that paused and restarted from a new peak, so
+losses could add up beyond the limit. REPORT.md explains the change; both are reported.
 
 Timing is the same as in backtest.py: decide at the close, trade at the next open. The one
 exception is the stop-loss, a resting order that can fill during the day. If the market opens

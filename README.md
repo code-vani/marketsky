@@ -21,6 +21,8 @@ Trading costs are included. "Worst fall" is the largest drop from a previous pea
 
 **In short:** it earns less than buy and hold, but it falls much less. In the 2020 crash, SPY fell 33.7% from its peak. The system was in cash four trading days after that peak and was down 3.5%.
 
+**Results depend on interest on cash:** idle cash earns the Treasury bill rate. Without it, the return is 6.2% a year over 2012-2026 and 3.6% in the test years. Most of that gap comes from the risk rule, which keeps trades small until losses recover, and interest speeds up that recovery.
+
 ![SPY fell 34% at its worst, the system fell 13%](docs/results.jpg)
 
 ## How it decides

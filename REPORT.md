@@ -172,6 +172,16 @@ These limits are part of the main entry (`src/risk.py`). Their values were set b
 | Average month | 0.70% | 0.87% | 0.74% |
 | **Months that reached the 1% target** | 58 of 132 (44%) | 22 of 48 (46%) | 80 of 180 (44%) |
 
+**Is the smaller fall just from holding cash?** Partly. This compares the main entry with always keeping its average share of capital in SPY and the rest in Treasury bills, rebalanced daily without costs. I added this check last and changed nothing because of it.
+
+| | Main entry, 2012-2026 | Always 65% in SPY | Main entry, test 2023-2026 | Always 62% in SPY |
+|---|---|---|---|---|
+| Return per year | 8.9% | 10.3% | 10.6% | 14.0% |
+| Sharpe | 1.00 | 0.96 | 1.14 | 1.42 |
+| Worst fall | -13.2% | -23.1% | -9.1% | -11.8% |
+
+Over the whole period the timing cut the worst fall by 10 points for 1.4 points less return a year. In the test years the simple mix had the better balance of return and risk.
+
 **What the overall limit costs**
 
 | Rules system | Return per year, 2012-2026 | Sharpe | Worst fall | Return per year, test |

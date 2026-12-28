@@ -1,0 +1,723 @@
+{
+  "data": {
+    "rows": 4672,
+    "first_date": "2008-06-02",
+    "last_date": "2026-12-24",
+    "years": 18.6,
+    "spy_up_day_share": 0.5502,
+    "problems": []
+  },
+  "rules": {
+    "validation 2012-2022": [
+      {
+        "total_return": 2.7504,
+        "cagr": 0.1279,
+        "volatility": 0.1702,
+        "sharpe": 0.793,
+        "max_drawdown": -0.3372,
+        "calmar": 0.379,
+        "worst_year": "2022: -18.2%",
+        "best_year": "2013: 32.3%",
+        "days": 2768,
+        "name": "Buy and hold SPY"
+      },
+      {
+        "total_return": 1.6135,
+        "cagr": 0.0914,
+        "volatility": 0.1037,
+        "sharpe": 0.896,
+        "max_drawdown": -0.1768,
+        "calmar": 0.517,
+        "worst_year": "2022: -17.0%",
+        "best_year": "2013: 28.1%",
+        "days": 2768,
+        "trades": 155,
+        "time_in_market": 0.771,
+        "avg_exposure": 0.771,
+        "name": "Rules (long or cash)"
+      },
+      {
+        "total_return": 0.8277,
+        "cagr": 0.0564,
+        "volatility": 0.1558,
+        "sharpe": 0.43,
+        "max_drawdown": -0.2924,
+        "calmar": 0.193,
+        "worst_year": "2022: -17.7%",
+        "best_year": "2013: 28.1%",
+        "days": 2768,
+        "trades": 221,
+        "time_in_market": 0.891,
+        "avg_exposure": 0.891,
+        "name": "Rules (long/short)"
+      }
+    ],
+    "test 2023-2026": [
+      {
+        "total_return": 1.0359,
+        "cagr": 0.1964,
+        "volatility": 0.1549,
+        "sharpe": 1.235,
+        "max_drawdown": -0.1876,
+        "calmar": 1.047,
+        "worst_year": "2026: 9.8%",
+        "best_year": "2023: 26.2%",
+        "days": 999,
+        "name": "Buy and hold SPY"
+      },
+      {
+        "total_return": 0.5383,
+        "cagr": 0.1148,
+        "volatility": 0.1157,
+        "sharpe": 0.997,
+        "max_drawdown": -0.1096,
+        "calmar": 1.047,
+        "worst_year": "2023: 5.8%",
+        "best_year": "2024: 20.5%",
+        "days": 999,
+        "trades": 49,
+        "time_in_market": 0.843,
+        "avg_exposure": 0.843,
+        "name": "Rules (long or cash)"
+      },
+      {
+        "total_return": 0.3313,
+        "cagr": 0.0748,
+        "volatility": 0.1442,
+        "sharpe": 0.573,
+        "max_drawdown": -0.1265,
+        "calmar": 0.592,
+        "worst_year": "2026: 1.1%",
+        "best_year": "2024: 20.5%",
+        "days": 999,
+        "trades": 66,
+        "time_in_market": 0.886,
+        "avg_exposure": 0.886,
+        "name": "Rules (long/short)"
+      }
+    ],
+    "all 2012-2026": [
+      {
+        "total_return": 6.6355,
+        "cagr": 0.1457,
+        "volatility": 0.1662,
+        "sharpe": 0.902,
+        "max_drawdown": -0.3372,
+        "calmar": 0.432,
+        "worst_year": "2022: -18.2%",
+        "best_year": "2013: 32.3%",
+        "days": 3767,
+        "name": "Buy and hold SPY"
+      },
+      {
+        "total_return": 3.0204,
+        "cagr": 0.0975,
+        "volatility": 0.107,
+        "sharpe": 0.924,
+        "max_drawdown": -0.2413,
+        "calmar": 0.404,
+        "worst_year": "2022: -17.0%",
+        "best_year": "2013: 28.1%",
+        "days": 3767,
+        "trades": 204,
+        "time_in_market": 0.79,
+        "avg_exposure": 0.79,
+        "name": "Rules (long or cash)"
+      },
+      {
+        "total_return": 1.4331,
+        "cagr": 0.0613,
+        "volatility": 0.1528,
+        "sharpe": 0.466,
+        "max_drawdown": -0.2924,
+        "calmar": 0.21,
+        "worst_year": "2022: -17.7%",
+        "best_year": "2013: 28.1%",
+        "days": 3767,
+        "trades": 288,
+        "time_in_market": 0.89,
+        "avg_exposure": 0.89,
+        "name": "Rules (long/short)"
+      }
+    ]
+  },
+  "rules_with_limits": {
+    "limits": {
+      "stop_loss": 0.05,
+      "risk_per_trade": 0.05,
+      "max_drawdown": 0.15,
+      "stop_wait": 5,
+      "room_per_trade": 0.5,
+      "halt_days": 21,
+      "monthly_target": 0.01,
+      "position_size": 1.0
+    },
+    "overall_limit_hit_on": [],
+    "performance": {
+      "validation 2012-2022": {
+        "total_return": 1.4127,
+        "cagr": 0.0835,
+        "volatility": 0.089,
+        "sharpe": 0.946,
+        "max_drawdown": -0.1241,
+        "calmar": 0.673,
+        "worst_year": "2022: -11.2%",
+        "best_year": "2013: 27.6%",
+        "days": 2768,
+        "trades": 154,
+        "time_in_market": 0.77,
+        "avg_exposure": 0.667,
+        "name": "Rules with risk limits",
+        "closed_trades": 77,
+        "win_rate": 0.4026,
+        "average_win_pct": 4.573,
+        "average_loss_pct": -1.03,
+        "worst_trade_pct": -5.095,
+        "stop_loss_exits": 1,
+        "stop_loss_gaps": 0,
+        "months": 132,
+        "months_target_hit": 58,
+        "share_of_months_target_hit": 0.4394,
+        "average_month": 0.007
+      },
+      "test 2023-2026": {
+        "total_return": 0.4899,
+        "cagr": 0.1058,
+        "volatility": 0.092,
+        "sharpe": 1.139,
+        "max_drawdown": -0.0911,
+        "calmar": 1.162,
+        "worst_year": "2026: 6.3%",
+        "best_year": "2024: 17.8%",
+        "days": 999,
+        "trades": 49,
+        "time_in_market": 0.843,
+        "avg_exposure": 0.619,
+        "name": "Rules with risk limits",
+        "closed_trades": 25,
+        "win_rate": 0.44,
+        "average_win_pct": 5.357,
+        "average_loss_pct": -1.345,
+        "worst_trade_pct": -4.1,
+        "stop_loss_exits": 0,
+        "stop_loss_gaps": 0,
+        "months": 48,
+        "months_target_hit": 22,
+        "share_of_months_target_hit": 0.4583,
+        "average_month": 0.0087
+      },
+      "all 2012-2026": {
+        "total_return": 2.5945,
+        "cagr": 0.0894,
+        "volatility": 0.0898,
+        "sharpe": 0.998,
+        "max_drawdown": -0.1318,
+        "calmar": 0.678,
+        "worst_year": "2022: -11.2%",
+        "best_year": "2013: 27.6%",
+        "days": 3767,
+        "trades": 203,
+        "time_in_market": 0.789,
+        "avg_exposure": 0.654,
+        "name": "Rules with risk limits",
+        "closed_trades": 102,
+        "win_rate": 0.4118,
+        "average_win_pct": 4.778,
+        "average_loss_pct": -1.103,
+        "worst_trade_pct": -5.095,
+        "stop_loss_exits": 1,
+        "stop_loss_gaps": 0,
+        "months": 180,
+        "months_target_hit": 80,
+        "share_of_months_target_hit": 0.4444,
+        "average_month": 0.0074
+      }
+    },
+    "comparison_2pct_risk_per_trade": {
+      "total_return": 1.1025,
+      "cagr": 0.051,
+      "volatility": 0.0445,
+      "sharpe": 1.138,
+      "max_drawdown": -0.0802,
+      "calmar": 0.636,
+      "worst_year": "2022: -5.6%",
+      "best_year": "2021: 11.7%",
+      "days": 3767
+    },
+    "comparison_restart_after_limit": {
+      "overall_limit_hit_on": [
+        "2022-04-21"
+      ],
+      "validation 2012-2022": {
+        "total_return": 1.592,
+        "cagr": 0.0906,
+        "volatility": 0.1033,
+        "sharpe": 0.892,
+        "max_drawdown": -0.1684,
+        "calmar": 0.538,
+        "worst_year": "2022: -16.1%",
+        "best_year": "2013: 28.1%",
+        "days": 2768
+      },
+      "test 2023-2026": {
+        "total_return": 0.5383,
+        "cagr": 0.1148,
+        "volatility": 0.1157,
+        "sharpe": 0.997,
+        "max_drawdown": -0.1096,
+        "calmar": 1.047,
+        "worst_year": "2023: 5.8%",
+        "best_year": "2024: 20.6%",
+        "days": 999
+      },
+      "all 2012-2026": {
+        "total_return": 2.9873,
+        "cagr": 0.0969,
+        "volatility": 0.1067,
+        "sharpe": 0.921,
+        "max_drawdown": -0.2335,
+        "calmar": 0.415,
+        "worst_year": "2022: -16.1%",
+        "best_year": "2013: 28.1%",
+        "days": 3767
+      }
+    }
+  },
+  "ml_direction": {
+    "configs_tried": 36,
+    "chosen": "up|logreg|h=20|C=0.01|buy>=0.55",
+    "chosen_validation_sharpe": 0.756,
+    "median_validation_sharpe_all_configs": 0.533,
+    "validation_classification": {
+      "n": 2768,
+      "accuracy": 0.6803,
+      "baseline_accuracy_always_majority": 0.6839,
+      "event_rate": 0.6839,
+      "top_decile_event_rate": 0.7112,
+      "lift_in_top_decile": 1.04,
+      "balanced_accuracy": 0.4974,
+      "auc": 0.4761,
+      "mean_train_accuracy": 0.6907,
+      "mean_train_auc": 0.6371
+    },
+    "test_classification": {
+      "n": 979,
+      "accuracy": 0.6915,
+      "baseline_accuracy_always_majority": 0.6915,
+      "event_rate": 0.6915,
+      "top_decile_event_rate": 0.5612,
+      "lift_in_top_decile": 0.81,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5049,
+      "mean_train_accuracy": 0.6889,
+      "mean_train_auc": 0.6114
+    },
+    "performance": {
+      "validation 2012-2022": {
+        "total_return": 2.4744,
+        "cagr": 0.1201,
+        "volatility": 0.1689,
+        "sharpe": 0.756,
+        "max_drawdown": -0.3372,
+        "calmar": 0.356,
+        "worst_year": "2022: -18.2%",
+        "best_year": "2013: 32.3%",
+        "days": 2768,
+        "trades": 47,
+        "time_in_market": 0.964,
+        "avg_exposure": 0.964,
+        "name": "ML-up (logreg, long or cash)"
+      },
+      "test 2023-2026": {
+        "total_return": 1.0739,
+        "cagr": 0.202,
+        "volatility": 0.1547,
+        "sharpe": 1.267,
+        "max_drawdown": -0.1876,
+        "calmar": 1.077,
+        "worst_year": "2026: 9.8%",
+        "best_year": "2024: 27.2%",
+        "days": 999,
+        "trades": 2,
+        "time_in_market": 0.997,
+        "avg_exposure": 0.997,
+        "name": "ML-up (logreg, long or cash)"
+      },
+      "all 2012-2026": {
+        "total_return": 6.2055,
+        "cagr": 0.1412,
+        "volatility": 0.1653,
+        "sharpe": 0.882,
+        "max_drawdown": -0.3372,
+        "calmar": 0.419,
+        "worst_year": "2022: -18.2%",
+        "best_year": "2013: 32.3%",
+        "days": 3767,
+        "trades": 49,
+        "time_in_market": 0.973,
+        "avg_exposure": 0.973,
+        "name": "ML-up (logreg, long or cash)"
+      }
+    }
+  },
+  "ml_risk": {
+    "configs_tried": 36,
+    "chosen": "stress|logreg|h=10|C=10.0|out>=0.3",
+    "chosen_validation_sharpe": 0.915,
+    "median_validation_sharpe_all_configs": 0.782,
+    "validation_classification": {
+      "n": 2768,
+      "accuracy": 0.866,
+      "baseline_accuracy_always_majority": 0.8952,
+      "event_rate": 0.1048,
+      "top_decile_event_rate": 0.1661,
+      "lift_in_top_decile": 1.59,
+      "balanced_accuracy": 0.5263,
+      "auc": 0.6095,
+      "mean_train_accuracy": 0.8805,
+      "mean_train_auc": 0.7107
+    },
+    "test_classification": {
+      "n": 989,
+      "accuracy": 0.8928,
+      "baseline_accuracy_always_majority": 0.9039,
+      "event_rate": 0.0961,
+      "top_decile_event_rate": 0.0909,
+      "lift_in_top_decile": 0.95,
+      "balanced_accuracy": 0.4938,
+      "auc": 0.6669,
+      "mean_train_accuracy": 0.8833,
+      "mean_train_auc": 0.7143
+    },
+    "performance": {
+      "validation 2012-2022": {
+        "total_return": 2.9314,
+        "cagr": 0.1327,
+        "volatility": 0.1479,
+        "sharpe": 0.917,
+        "max_drawdown": -0.245,
+        "calmar": 0.542,
+        "worst_year": "2022: -18.2%",
+        "best_year": "2020: 53.2%",
+        "days": 2768,
+        "trades": 79,
+        "time_in_market": 0.95,
+        "avg_exposure": 0.95,
+        "name": "ML-stress (logreg, long or cash)"
+      },
+      "test 2023-2026": {
+        "total_return": 0.7433,
+        "cagr": 0.1505,
+        "volatility": 0.1447,
+        "sharpe": 1.042,
+        "max_drawdown": -0.2579,
+        "calmar": 0.584,
+        "worst_year": "2025: 3.9%",
+        "best_year": "2023: 26.2%",
+        "days": 999,
+        "trades": 16,
+        "time_in_market": 0.989,
+        "avg_exposure": 0.989,
+        "name": "ML-stress (logreg, long or cash)"
+      },
+      "all 2012-2026": {
+        "total_return": 5.8537,
+        "cagr": 0.1374,
+        "volatility": 0.147,
+        "sharpe": 0.95,
+        "max_drawdown": -0.2579,
+        "calmar": 0.533,
+        "worst_year": "2022: -18.2%",
+        "best_year": "2020: 53.2%",
+        "days": 3767,
+        "trades": 95,
+        "time_in_market": 0.96,
+        "avg_exposure": 0.96,
+        "name": "ML-stress (logreg, long or cash)"
+      }
+    }
+  },
+  "ml_risk_v2": {
+    "configs_tried": 48,
+    "chosen": "stress|logreg|h=10|C=10.0|scale 0.2-0.5",
+    "chosen_validation_sharpe": 0.91,
+    "median_validation_sharpe_all_configs": 0.775,
+    "validation_classification": {
+      "n": 2768,
+      "accuracy": 0.8902,
+      "baseline_accuracy_always_majority": 0.8952,
+      "event_rate": 0.1048,
+      "top_decile_event_rate": 0.1588,
+      "lift_in_top_decile": 1.52,
+      "balanced_accuracy": 0.5215,
+      "auc": 0.6104,
+      "mean_train_accuracy": 0.8834,
+      "mean_train_auc": 0.7511
+    },
+    "test_classification": {
+      "n": 989,
+      "accuracy": 0.9029,
+      "baseline_accuracy_always_majority": 0.9039,
+      "event_rate": 0.0961,
+      "top_decile_event_rate": 0.1111,
+      "lift_in_top_decile": 1.16,
+      "balanced_accuracy": 0.4994,
+      "auc": 0.6664,
+      "mean_train_accuracy": 0.8842,
+      "mean_train_auc": 0.7345
+    },
+    "performance": {
+      "validation 2012-2022": {
+        "total_return": 2.3209,
+        "cagr": 0.1155,
+        "volatility": 0.1281,
+        "sharpe": 0.918,
+        "max_drawdown": -0.1938,
+        "calmar": 0.596,
+        "worst_year": "2022: -13.8%",
+        "best_year": "2019: 27.1%",
+        "days": 2768,
+        "trades": 36,
+        "time_in_market": 1.0,
+        "avg_exposure": 0.885,
+        "name": "ML-stress_v2 (logreg, long or cash)"
+      },
+      "test 2023-2026": {
+        "total_return": 0.7188,
+        "cagr": 0.1464,
+        "volatility": 0.1283,
+        "sharpe": 1.129,
+        "max_drawdown": -0.196,
+        "calmar": 0.747,
+        "worst_year": "2026: 8.2%",
+        "best_year": "2023: 21.6%",
+        "days": 999,
+        "trades": 10,
+        "time_in_market": 0.995,
+        "avg_exposure": 0.85,
+        "name": "ML-stress_v2 (logreg, long or cash)"
+      },
+      "all 2012-2026": {
+        "total_return": 4.7079,
+        "cagr": 0.1236,
+        "volatility": 0.1281,
+        "sharpe": 0.974,
+        "max_drawdown": -0.196,
+        "calmar": 0.63,
+        "worst_year": "2022: -13.8%",
+        "best_year": "2019: 27.1%",
+        "days": 3767,
+        "trades": 46,
+        "time_in_market": 0.998,
+        "avg_exposure": 0.876,
+        "name": "ML-stress_v2 (logreg, long or cash)"
+      }
+    }
+  },
+  "improvement_steps": {
+    "validation 2012-2022": {
+      "v1 (five factors, all-or-nothing)": {
+        "cagr": 0.1327,
+        "sharpe": 0.917,
+        "max_drawdown": -0.245,
+        "trades": 79,
+        "avg_exposure": 0.95
+      },
+      "v2 inputs, all-or-nothing (same 0.3 cut-off as v1)": {
+        "cagr": 0.1116,
+        "sharpe": 0.807,
+        "max_drawdown": -0.2666,
+        "trades": 37,
+        "avg_exposure": 0.953
+      },
+      "v2 inputs + scaled position": {
+        "cagr": 0.1221,
+        "sharpe": 0.887,
+        "max_drawdown": -0.242,
+        "trades": 368,
+        "avg_exposure": 0.954
+      },
+      "v2 inputs + scaled + steadier trading (final)": {
+        "cagr": 0.1155,
+        "sharpe": 0.918,
+        "max_drawdown": -0.1938,
+        "trades": 36,
+        "avg_exposure": 0.885
+      }
+    },
+    "test 2023-2026": {
+      "v1 (five factors, all-or-nothing)": {
+        "cagr": 0.1505,
+        "sharpe": 1.042,
+        "max_drawdown": -0.2579,
+        "trades": 16,
+        "avg_exposure": 0.989
+      },
+      "v2 inputs, all-or-nothing (same 0.3 cut-off as v1)": {
+        "cagr": 0.1449,
+        "sharpe": 1.01,
+        "max_drawdown": -0.2518,
+        "trades": 14,
+        "avg_exposure": 0.989
+      },
+      "v2 inputs + scaled position": {
+        "cagr": 0.1668,
+        "sharpe": 1.165,
+        "max_drawdown": -0.2104,
+        "trades": 86,
+        "avg_exposure": 0.985
+      },
+      "v2 inputs + scaled + steadier trading (final)": {
+        "cagr": 0.1464,
+        "sharpe": 1.129,
+        "max_drawdown": -0.196,
+        "trades": 10,
+        "avg_exposure": 0.85
+      }
+    },
+    "all 2012-2026": {
+      "v1 (five factors, all-or-nothing)": {
+        "cagr": 0.1374,
+        "sharpe": 0.95,
+        "max_drawdown": -0.2579,
+        "trades": 95,
+        "avg_exposure": 0.96
+      },
+      "v2 inputs, all-or-nothing (same 0.3 cut-off as v1)": {
+        "cagr": 0.1203,
+        "sharpe": 0.861,
+        "max_drawdown": -0.2666,
+        "trades": 51,
+        "avg_exposure": 0.963
+      },
+      "v2 inputs + scaled position": {
+        "cagr": 0.1338,
+        "sharpe": 0.961,
+        "max_drawdown": -0.242,
+        "trades": 454,
+        "avg_exposure": 0.962
+      },
+      "v2 inputs + scaled + steadier trading (final)": {
+        "cagr": 0.1236,
+        "sharpe": 0.974,
+        "max_drawdown": -0.196,
+        "trades": 46,
+        "avg_exposure": 0.876
+      }
+    }
+  },
+  "tests": {
+    "delay_sharpe_rules": {
+      "+0 day(s)": 0.924,
+      "+1 day(s)": 0.763,
+      "+2 day(s)": 0.99,
+      "+5 day(s)": 0.937
+    },
+    "cost_sensitivity_rules": {
+      "0 bp": {
+        "sharpe": 0.987,
+        "cagr": 0.1051
+      },
+      "5 bp": {
+        "sharpe": 0.924,
+        "cagr": 0.0975
+      },
+      "10 bp": {
+        "sharpe": 0.86,
+        "cagr": 0.0901
+      },
+      "20 bp": {
+        "sharpe": 0.732,
+        "cagr": 0.0753
+      }
+    },
+    "random_strategies": {
+      "our_sharpe": 0.924,
+      "random_median_sharpe": 0.779,
+      "random_95th_percentile_sharpe": 1.005,
+      "share_of_random_that_beat_us": 0.126
+    },
+    "risk_model_auc_vs_chance": {
+      "risk v1, validation 2012-2022": {
+        "real_auc": 0.6095,
+        "chance_auc_median": 0.4985,
+        "chance_auc_95th_percentile": 0.5894,
+        "p_value_share_of_chance_runs_at_least_as_good": 0.015
+      },
+      "risk v1, test 2023-2026": {
+        "real_auc": 0.6669,
+        "chance_auc_median": 0.4959,
+        "chance_auc_95th_percentile": 0.6295,
+        "p_value_share_of_chance_runs_at_least_as_good": 0.01
+      },
+      "risk v2, validation 2012-2022": {
+        "real_auc": 0.6104,
+        "chance_auc_median": 0.4956,
+        "chance_auc_95th_percentile": 0.6125,
+        "p_value_share_of_chance_runs_at_least_as_good": 0.062
+      },
+      "risk v2, test 2023-2026": {
+        "real_auc": 0.6664,
+        "chance_auc_median": 0.4947,
+        "chance_auc_95th_percentile": 0.6379,
+        "p_value_share_of_chance_runs_at_least_as_good": 0.023
+      }
+    },
+    "drop_one_factor_rules": {
+      "without trend": {
+        "sharpe": 0.891,
+        "max_drawdown": -0.2176
+      },
+      "without momentum": {
+        "sharpe": 0.969,
+        "max_drawdown": -0.2005
+      },
+      "without fear_curve": {
+        "sharpe": 0.883,
+        "max_drawdown": -0.2195
+      },
+      "without credit": {
+        "sharpe": 0.815,
+        "max_drawdown": -0.1875
+      },
+      "without global_agreement": {
+        "sharpe": 0.946,
+        "max_drawdown": -0.2129
+      },
+      "all five": {
+        "sharpe": 0.924,
+        "max_drawdown": -0.2413
+      }
+    },
+    "rules_threshold_sensitivity": {
+      "buy at +1": {
+        "sharpe": 0.927,
+        "cagr": 0.1052,
+        "max_drawdown": -0.2162,
+        "time_in_market": 0.847
+      },
+      "buy at +2": {
+        "sharpe": 0.924,
+        "cagr": 0.0975,
+        "max_drawdown": -0.2413,
+        "time_in_market": 0.79
+      },
+      "buy at +3": {
+        "sharpe": 0.849,
+        "cagr": 0.0791,
+        "max_drawdown": -0.2012,
+        "time_in_market": 0.669
+      },
+      "buy at +4": {
+        "sharpe": 0.898,
+        "cagr": 0.0713,
+        "max_drawdown": -0.0922,
+        "time_in_market": 0.525
+      }
+    },
+    "years_rules_beat_buy_and_hold": "2 of 15",
+    "years_rules_lost_less_in_down_years": "2 of 2",
+    "years_ml_v2_beat_buy_and_hold": "3 of 15",
+    "years_ml_v2_lost_less_in_down_years": "1 of 2"
+  }
+}

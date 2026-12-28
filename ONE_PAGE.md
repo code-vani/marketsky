@@ -1,6 +1,6 @@
 # Marketsky: a five-factor trading system for SPY
 
-**Goal:** decide each day whether to buy, sell or stay out of SPY, a fund that tracks the S&P 500, and lose less than buy-and-hold in bad markets. Code: [github.com/code-vani/marketsky](https://github.com/code-vani/marketsky). Open `dashboard.html` to explore it.
+**Goal:** decide each day whether to buy, sell or stay out of SPY, a fund that tracks the S&P 500, and lose less than buy-and-hold in bad markets. [Live dashboard](https://code-vani.github.io/marketsky/dashboard.html), [demo video](https://www.youtube.com/watch?v=lFBKC5Fwopk), [code](https://github.com/code-vani/marketsky).
 
 ## Design
 Each factor votes -1, 0 or +1:
@@ -27,7 +27,7 @@ Marketsky had 65% of its money in SPY on average (62% in the test years), so "al
 ## Limits
 - It earns less than buy-and-hold. Against always holding the same share, it cut the worst fall by 10 points over 2012-2026 for 1.4 points less return a year, but in the test years the simple mix had the better balance of return and risk.
 - 13% of random strategies matched or beat the voting rules on Sharpe ratio (return per unit of risk).
-- My own factor and momentum each added about 0.4 points of return a year over 2012-2026, but did not help in the test years.
+- My own factor and momentum each added about 0.4 points of return a year over 2012-2026. They did not help in the test years, and without the risk limits (the test shown on the dashboard) they slightly lowered the Sharpe ratio.
 - The test years were not perfectly unseen: my earlier project, QuantEdge, had tested four of these factors on them, and some choices, including the 15% rule, came after seeing test results. `REPORT.md` lists them.
 
 ## Left out, and why

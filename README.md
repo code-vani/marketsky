@@ -4,6 +4,8 @@ Marketsky reads the US stock market like the weather. After every trading day it
 
 It was built for the Dumroo Hackathon 2026, Problem 1. It uses historical data only and no real money.
 
+**[Open the live dashboard](https://code-vani.github.io/marketsky/dashboard.html)** | **[Watch the demo video (2:21)](https://www.youtube.com/watch?v=lFBKC5Fwopk)**
+
 ![The dashboard on a buy day: a high sun and five balloons, one for each factor](docs/buy.jpg)
 
 ## Results
@@ -66,7 +68,7 @@ python -m venv .venv
 
 ## The dashboard
 
-Download the project and open `dashboard.html` in a browser. It is one file and also works offline.
+[Open it live](https://code-vani.github.io/marketsky/dashboard.html), or download the project and open `dashboard.html` in a browser. It is one file and also works offline.
 
 - **Today's sky:** the mountains are SPY's real price, each balloon is a factor and the sun is the total score. Pick any day since 2012, or press **Play the 2020 crash**.
 - **Results:** returns, falls and yearly numbers against buy and hold.
